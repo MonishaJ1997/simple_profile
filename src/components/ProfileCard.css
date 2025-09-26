@@ -1,0 +1,15 @@
+/* External Styling */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007bff;
+}
+
+.location {
+  font-size: 16px;
+  color: #007bff;
+  font-style: italic;
+  margin-top: 5px;
+}
